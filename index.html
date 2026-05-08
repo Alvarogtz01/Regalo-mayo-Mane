@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para ti, Manuela ❤️ Nuestra Reina</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="particles"></div>
+
+    <div class="content-wrapper">
+        <header>
+            <h1 class="glitter-text">¡Feliz Día de las Madres!</h1>
+            <h2>Manuela, la luz y el amor de nuestra familia ✨</h2>
+        </header>
+
+        <main>
+            <section class="envelope-section">
+                <p class="instruction">Toca nuestra carta de amor 💌</p>
+                <div class="envelope-wrapper" id="envelope">
+                    <div class="envelope">
+                        <div class="flap"></div>
+                        <div class="pocket"></div>
+                        <div class="letter">
+                            <h3>Mi amada Manuela,</h3>
+                            <p>En este día, Álvaro y Liah queremos decirte lo inmensamente afortunados que somos. Eres nuestra musa, nuestra guerrera y el corazón de este hogar.</p>
+                            <p>Gracias por convertir cada momento en magia y por enseñarnos el amor incondicional.</p>
+                            <p class="signature">Por siempre tuyos,<br>Álvaro y Liah 👨‍👩‍👧</p>
+                        </div>
+                        <div class="heart-seal">❤️</div>
+                    </div>
+                </div>
+            </section>
+
+            <div id="lyrics-container"></div>
+
+            <section class="surprises-section">
+                <p class="instruction-small">Explora nuestros recuerdos 👇</p>
+                <div class="box-grid">
+                    <div class="box-item sparkle" data-img="Foto1.jpg" data-title="Nuestra Eterna Aventura" data-text="Donde comenzó el sueño que hoy vivimos. Cada segundo a tu lado es un regalo, eres mi compañera perfecta.">💝</div>
+                    <div class="box-item sparkle" data-img="Foto2.jpg" data-title="El Milagro de Liah" data-text="Verte convertirte en madre fue el momento más sublime. Tu ternura con Liah es infinita.">🌸</div>
+                    <div class="box-item sparkle" data-img="Foto3.jpg" data-title="Amor Puro" data-text="Cada abrazo tuyo es su refugio y mi paz. Gracias por cuidar de nosotros con tanta dedicación.">💖</div>
+                    <div class="box-item sparkle" data-img="Foto4.jpg" data-title="Nuestro Mundo" data-text="Eres nuestro lugar seguro. ¡Te amamos más allá de las palabras! La mejor mamá del mundo.">✨</div>
+                </div>
+            </section>
+
+            <section class="counters-section">
+                <div class="counter-box">
+                    <span id="days-love" class="counter-number">0</span>
+                    <p class="counter-text">Días desde que nuestra historia comenzó (10/05/22) ❤️</p>
+                </div>
+                <div class="counter-box">
+                    <span id="days-liah" class="counter-number">0</span>
+                    <p class="counter-text">Días de magia desde que Liah llegó (29/05/24) 🍼</p>
+                </div>
+            </section>
+
+            <button id="secret-btn" class="secret-btn">🌸 Toca para un último abrazo 🌸</button>
+        </main>
+    </div>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-content glass-premium">
+            <span class="close-btn">&times;</span>
+            <img id="modal-img" src="" alt="Recuerdo">
+            <div class="text-details">
+                <h3 id="modal-title"></h3>
+                <p id="modal-text"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
